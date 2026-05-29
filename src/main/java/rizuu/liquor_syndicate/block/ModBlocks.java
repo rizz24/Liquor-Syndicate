@@ -19,7 +19,11 @@ public class ModBlocks {
 
     public static final Block sampleBlock = registerBlock("sample_block", new Block(AbstractBlock.Settings
             .create().registryKey(RegistryKey.of(RegistryKeys.BLOCK, Identifier.of(LiquorSyndicate.MOD_ID, "sample_block")))
-                    .strength(4f).requiresTool().sounds(BlockSoundGroup.AMETHYST_BLOCK)));
+            .strength(4f).requiresTool().sounds(BlockSoundGroup.AMETHYST_BLOCK)));
+
+    public static final Block rawSampleBlock = registerBlock("raw_sample_block", new Block(AbstractBlock.Settings
+            .create().registryKey(RegistryKey.of(RegistryKeys.BLOCK, Identifier.of(LiquorSyndicate.MOD_ID, "raw_sample_block")))
+            .strength(4f).requiresTool()));
 
     private static Block registerBlock(String name, Block block) {
         registerBlocksItem(name, block);
@@ -37,6 +41,7 @@ public class ModBlocks {
         LiquorSyndicate.LOGGER.info("Registering ModBlocks for " + LiquorSyndicate.MOD_ID);
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
             entries.add(ModBlocks.sampleBlock);
+            entries.add(ModBlocks.rawSampleBlock);
         });
 
     }

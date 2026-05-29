@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.2,
+  "group": "sample_item",
+  "ingredient": "liquor_syndicate:raw_sample_item",
+  "result": {
+    "id": "liquor_syndicate:sample_item"
+  }
+}

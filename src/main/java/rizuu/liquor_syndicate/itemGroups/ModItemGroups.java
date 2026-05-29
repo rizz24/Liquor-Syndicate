@@ -18,7 +18,9 @@ public class ModItemGroups {
                     .displayName(Text.translatable("itemgroup.lsmc.moditemgroups"))
                     .entries(((displayContext, entries) -> {
                         entries.add((ModItems.copperCoin));
+                        entries.add((ModItems.rawSampleItem));
                         entries.add((ModBlocks.sampleBlock));
+                        entries.add((ModBlocks.rawSampleBlock));
                     })).build());
 
     public static void registerItemGroups() {

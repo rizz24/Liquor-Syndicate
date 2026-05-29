@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "liquor_syndicate:block/raw_sample_block"
+    }
+  }
+}

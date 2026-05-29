@@ -12,6 +12,8 @@ import rizuu.liquor_syndicate.LiquorSyndicate;
 
 public class ModItems {
 
+    public static final Item sampleItem = registerItem("sample_item", new Item.Settings());
+    public static final Item rawSampleItem = registerItem("raw_sample_item", new Item.Settings());
     public static final Item copperCoin = registerItem("copper_coin", new Item.Settings());
 //    public static final Item ironCoin = registerItem("iron_coin", new Item(new Item.Settings()));
 //    public static final Item goldCoin = registerItem("gold_coin", new Item(new Item.Settings()));
@@ -30,6 +32,8 @@ public class ModItems {
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(entries -> {
             entries.add(ModItems.copperCoin);
+            entries.add(ModItems.sampleItem);
+            entries.add(ModItems.rawSampleItem);
         });
 
     }

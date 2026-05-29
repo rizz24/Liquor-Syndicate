@@ -1,7 +1,10 @@
 {
   "item.liquor_syndicate.copper_coin": "Copper Coin",
+  "item.liquor_syndicate.sample_item": "Sample Item",
+  "item.liquor_syndicate.raw_sample_item": "Raw Sample Item",
 
   "block.liquor_syndicate.sample_block": "Sample Block",
+  "block.liquor_syndicate.raw_sample_block": "Raw Sample Block",
 
   "itemgroup.lsmc.moditemgroups": "Liquor Syndicate"
 }

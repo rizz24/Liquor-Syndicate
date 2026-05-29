@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+      "liquor_syndicate:sample_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "liquor_syndicate:sample_item"
+  }
+}
