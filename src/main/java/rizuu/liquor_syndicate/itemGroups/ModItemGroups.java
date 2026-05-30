@@ -33,6 +33,8 @@ public class ModItemGroups {
 
                         entries.add((ModItems.StarlightAshes));
 
+//                        entries.add((ModBlocks.inviSign));
+
                     })).build());
 
     public static void registerItemGroups() {

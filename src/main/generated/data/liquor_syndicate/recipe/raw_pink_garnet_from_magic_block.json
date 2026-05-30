@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "liquor_syndicate:magic_block"
+  ],
+  "result": {
+    "count": 32,
+    "id": "liquor_syndicate:raw_sample_item"
+  }
+}

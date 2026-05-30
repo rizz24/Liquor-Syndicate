@@ -1,5 +1,5 @@
 {
-  "_comment": "can be mined only with stone pickaxe and up",
+  "_comment": "breakable only with stone pickaxe and up",
 
   "replace": false,
   "values": [

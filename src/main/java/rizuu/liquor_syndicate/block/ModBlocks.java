@@ -1,8 +1,7 @@
 package rizuu.liquor_syndicate.block;
 
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
-import net.minecraft.block.AbstractBlock;
-import net.minecraft.block.Block;
+import net.minecraft.block.*;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
@@ -32,6 +31,9 @@ public class ModBlocks {
             properties -> new MagicBlock(properties.strength(1f).requiresTool().sounds(BlockSoundGroup.STONE)));
 //            properties -> new MagicBlock(properties.strength(1f).requiresTool().sounds(ModSounds.MAGIC_BLOCK_SOUNDS)));
 
+//    public static final Block inviSign = registerBlock("invisible_sign",
+//            properties -> new SignBlock(WoodType.OAK,properties.strength(2f).requiresTool()));
+
 
     private static Block registerBlock(String name, Function<AbstractBlock.Settings, Block> function) {
         Block toRegister = function.apply(AbstractBlock.Settings.create().registryKey(RegistryKey.of(RegistryKeys.BLOCK, Identifier.of(LiquorSyndicate.MOD_ID, name))));
@@ -52,6 +54,7 @@ public class ModBlocks {
             entries.add(ModBlocks.sampleBlock);
             entries.add(ModBlocks.rawSampleBlock);
             entries.add(ModBlocks.MAGIC_BLOCK);
+//            entries.add(ModBlocks.inviSign);
         });
 
     }

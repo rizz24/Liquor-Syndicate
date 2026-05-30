@@ -1,7 +1,4 @@
 {
-  "_comment": "can be mined only with iron pickaxe and up",
-
-  "replace": false,
   "values": [
     "liquor_syndicate:sample_block",
     "liquor_syndicate:raw_sample_block"

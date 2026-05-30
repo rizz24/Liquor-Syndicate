@@ -16,6 +16,8 @@
 
   "block.liquor_syndicate.magic_block": "Magic Block",
 
+  "block.liquor_syndicate.invisible_sign": "Invisible Sign",
+
   "tooltip.liquor_syndicate.chisel.shift_down": "This item chisels blocks into Bricks!",
   "tooltip.liquor_syndicate.chisel": "Press §eShift§r for more Information!",
 

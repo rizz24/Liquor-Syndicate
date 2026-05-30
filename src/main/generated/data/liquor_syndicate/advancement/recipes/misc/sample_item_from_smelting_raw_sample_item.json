@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_sample_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "liquor_syndicate:raw_sample_item"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "liquor_syndicate:sample_item_from_smelting_raw_sample_item"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_sample_item"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "liquor_syndicate:sample_item_from_smelting_raw_sample_item"
+    ]
+  }
+}

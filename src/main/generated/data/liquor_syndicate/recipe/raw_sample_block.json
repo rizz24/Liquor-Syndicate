@@ -2,15 +2,15 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": "liquor_syndicate:sample_item"
+    "R": "liquor_syndicate:raw_sample_item"
   },
   "pattern": [
-    "###",
-    "###",
-    "###"
+    "RRR",
+    "RRR",
+    "RRR"
   ],
   "result": {
     "count": 1,
-    "id": "liquor_syndicate:sample_block"
+    "id": "liquor_syndicate:raw_sample_block"
   }
-} 
+}
