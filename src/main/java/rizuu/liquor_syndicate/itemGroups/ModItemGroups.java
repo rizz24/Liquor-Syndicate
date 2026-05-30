@@ -17,10 +17,22 @@ public class ModItemGroups {
             FabricItemGroup.builder().icon(() -> new ItemStack(ModItems.copperCoin))
                     .displayName(Text.translatable("itemgroup.lsmc.moditemgroups"))
                     .entries(((displayContext, entries) -> {
+
                         entries.add((ModItems.copperCoin));
-                        entries.add((ModItems.rawSampleItem));
+
                         entries.add((ModBlocks.sampleBlock));
                         entries.add((ModBlocks.rawSampleBlock));
+                        entries.add((ModItems.sampleItem));
+                        entries.add((ModItems.rawSampleItem));
+
+                        entries.add((ModItems.CHISEL));
+
+                        entries.add((ModBlocks.MAGIC_BLOCK));
+
+                        entries.add((ModItems.CAULIFLOWER));
+
+                        entries.add((ModItems.StarlightAshes));
+
                     })).build());
 
     public static void registerItemGroups() {

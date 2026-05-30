@@ -2,6 +2,7 @@ package rizuu.liquor_syndicate;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.registry.FuelRegistryEvents;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import rizuu.liquor_syndicate.block.ModBlocks;
@@ -18,6 +19,11 @@ public class LiquorSyndicate implements ModInitializer {
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
 		ModItemGroups.registerItemGroups();
+
+		FuelRegistryEvents.BUILD.register((builder, context) -> {
+			builder.add(ModItems.StarlightAshes, 600);
+		});
+
 		LOGGER.info("Liquor Syndicate has been initialized");
 	}
 }

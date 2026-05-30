@@ -1,10 +1,23 @@
 {
+  "itemgroup.lsmc.moditemgroups": "Liquor Syndicate",
+
   "item.liquor_syndicate.copper_coin": "Copper Coin",
   "item.liquor_syndicate.sample_item": "Sample Item",
   "item.liquor_syndicate.raw_sample_item": "Raw Sample Item",
 
+  "item.liquor_syndicate.chisel": "Chisel",
+
+  "item.liquor_syndicate.cauliflower": "Cauliflower",
+
+  "item.liquor_syndicate.starlight_ashes": "Starlight Ashes",
+
   "block.liquor_syndicate.sample_block": "Sample Block",
   "block.liquor_syndicate.raw_sample_block": "Raw Sample Block",
 
-  "itemgroup.lsmc.moditemgroups": "Liquor Syndicate"
+  "block.liquor_syndicate.magic_block": "Magic Block",
+
+  "tooltip.liquor_syndicate.chisel.shift_down": "This item chisels blocks into Bricks!",
+  "tooltip.liquor_syndicate.chisel": "Press §eShift§r for more Information!",
+
+  "tooltip.liquor_syndicate.cauliflower.tooltip": "This is delicious!"
 }
