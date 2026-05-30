@@ -2,22 +2,19 @@ package rizuu.liquor_syndicate.block.custom;
 
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
-import net.minecraft.client.MinecraftClient;
-import net.minecraft.component.type.TooltipDisplayComponent;
 import net.minecraft.entity.Entity;
+import net.minecraft.entity.ItemEntity;
 import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
-import net.minecraft.item.tooltip.TooltipType;
+import net.minecraft.item.Items;
 import net.minecraft.sound.SoundCategory;
 import net.minecraft.sound.SoundEvents;
-import net.minecraft.text.Text;
 import net.minecraft.util.ActionResult;
 import net.minecraft.util.hit.BlockHitResult;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
-
-import java.util.function.Consumer;
+import rizuu.liquor_syndicate.item.ModItems;
+import rizuu.liquor_syndicate.utils.ModTags;
 
 public class MagicBlock extends Block {
     public MagicBlock(Settings settings) {
@@ -32,14 +29,20 @@ public class MagicBlock extends Block {
 
     @Override
     public void onSteppedOn(World world, BlockPos pos, BlockState state, Entity entity) {
-//        if (entity instanceof ItemEntity itemEntity && isValidItem(itemEntity.getStack())) {
-//            itemEntity.setStack(new ItemStack(Items.DIAMOND, itemEntity.getStack().getCount()));
-//        }
+        if(entity instanceof ItemEntity itemEntity) {
+//            if(itemEntity.getStack().getItem() == Items.STICK) {
+//                itemEntity.setStack(new ItemStack(Items.DIAMOND, itemEntity.getStack().getCount()));
+//            }
+            if(isValidItem(itemEntity.getStack())) {
+                itemEntity.setStack(new ItemStack(Items.DIAMOND, itemEntity.getStack().getCount()));
+            }
+        }
         super.onSteppedOn(world, pos, state, entity);
     }
 
-//    private boolean isValidItem(ItemStack stack) {
-//        return stack.isIn(ModTags.Items.TRANSFORMABLE.ITEMS);
-//    }
+    private boolean isValidItem(ItemStack stack) {
+        return stack.isIn(ModTags.Items.TRANSFORMABLE_ITEMS);
+    }
+
 
 }
