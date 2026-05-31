@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right",
+  "textures": {
+    "bottom": "liquor_syndicate:block/door_bottom",
+    "top": "liquor_syndicate:block/door_top"
+  }
+}

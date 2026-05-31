@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_inventory",
+  "textures": {
+    "texture": "liquor_syndicate:block/sample_block"
+  }
+}

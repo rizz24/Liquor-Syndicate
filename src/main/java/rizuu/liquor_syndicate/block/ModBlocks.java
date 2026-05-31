@@ -5,7 +5,6 @@ import net.minecraft.block.*;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
-import net.minecraft.item.Items;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.registry.RegistryKey;
@@ -13,6 +12,7 @@ import net.minecraft.registry.RegistryKeys;
 import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 import rizuu.liquor_syndicate.LiquorSyndicate;
+import rizuu.liquor_syndicate.block.custom.LampBlock;
 import rizuu.liquor_syndicate.block.custom.MagicBlock;
 
 import java.util.function.Function;
@@ -30,6 +30,38 @@ public class ModBlocks {
     public static final Block MAGIC_BLOCK = registerBlock("magic_block",
             properties -> new MagicBlock(properties.strength(1f).requiresTool().sounds(BlockSoundGroup.STONE)));
 //            properties -> new MagicBlock(properties.strength(1f).requiresTool().sounds(ModSounds.MAGIC_BLOCK_SOUNDS)));
+
+    public static final Block sampleBlock_Stair = registerBlock("stair",
+            properties -> new StairsBlock(ModBlocks.sampleBlock.getDefaultState(),
+                    properties.strength(2f).requiresTool()));
+    public static final Block sampleBlock_Slab = registerBlock("slab",
+            properties -> new SlabBlock(properties.strength(2f).requiresTool()));
+
+    public static final Block sampleBlock_Button = registerBlock("button",
+            properties -> new ButtonBlock(BlockSetType.IRON, 2,
+                    properties.strength(2f).requiresTool().noCollision()));
+    public static final Block sampleBlock_PressurePlate = registerBlock("pressure_plate",
+            properties -> new PressurePlateBlock(BlockSetType.IRON,
+                    properties.strength(2f).requiresTool()));
+
+    public static final Block sampleBlock_Fence = registerBlock("fence",
+            properties -> new FenceBlock(properties.strength(2f).requiresTool()));
+    public static final Block sampleBlock_FenceGate = registerBlock("fence_gate",
+            properties -> new FenceGateBlock(WoodType.ACACIA,
+                    properties.strength(2f).requiresTool()));
+    public static final Block sampleBlock_Wall = registerBlock("wall",
+            properties -> new WallBlock(properties.strength(2f).requiresTool()));
+
+    public static final Block sampleBlock_Door = registerBlock("door",
+            properties -> new DoorBlock(BlockSetType.IRON,
+                    properties.strength(2f).requiresTool().nonOpaque()));
+    public static final Block sampleBlock_Trapdoor = registerBlock("trapdoor",
+            properties -> new TrapdoorBlock(BlockSetType.IRON,
+                    properties.strength(2f).requiresTool().nonOpaque()));
+
+    public static final Block sampleLamp = registerBlock("lamp",
+            properties -> new LampBlock(properties
+                    .strength(1f).requiresTool().luminance(state -> state.get(LampBlock.CLICKED) ? 15 : 0)));
 
 //    public static final Block inviSign = registerBlock("invisible_sign",
 //            properties -> new SignBlock(WoodType.OAK,properties.strength(2f).requiresTool()));

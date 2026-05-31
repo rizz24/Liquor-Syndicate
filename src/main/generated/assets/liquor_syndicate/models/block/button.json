@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "liquor_syndicate:block/sample_block"
+  }
+}

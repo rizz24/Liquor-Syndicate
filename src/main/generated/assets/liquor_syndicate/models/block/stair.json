@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "liquor_syndicate:block/sample_block",
+    "side": "liquor_syndicate:block/sample_block",
+    "top": "liquor_syndicate:block/sample_block"
+  }
+}

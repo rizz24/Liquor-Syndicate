@@ -11,15 +11,41 @@
 
   "item.liquor_syndicate.starlight_ashes": "Starlight Ashes",
 
+
+
+
+
   "block.liquor_syndicate.sample_block": "Sample Block",
   "block.liquor_syndicate.raw_sample_block": "Raw Sample Block",
 
   "block.liquor_syndicate.magic_block": "Magic Block",
 
-  "block.liquor_syndicate.invisible_sign": "Invisible Sign",
+  "block.liquor_syndicate.stairs": "Pink Garnet Stairs",
+  "block.liquor_syndicate.slab": "Pink Garnet Slab",
+
+  "block.liquor_syndicate.button": "Pink Garnet Button",
+  "block.liquor_syndicate.pressure_plate": "Pink Garnet Pressure Plate",
+
+  "block.liquor_syndicate.fence": "Pink Garnet Fence",
+  "block.liquor_syndicate.fence_gate": "Pink Garnet Fence Gate",
+  "block.liquor_syndicate.wall": "Pink Garnet Wall",
+
+  "block.liquor_syndicate.door": "Pink Garnet Door",
+  "block.liquor_syndicate.trapdoor": "Pink Garnet Trapdoor",
+
+  "block.liquor_syndicate.lamp": "Pink Garnet Lamp",
+
+
+
+
 
   "tooltip.liquor_syndicate.chisel.shift_down": "This item chisels blocks into Bricks!",
   "tooltip.liquor_syndicate.chisel": "Press §eShift§r for more Information!",
 
-  "tooltip.liquor_syndicate.cauliflower.tooltip": "This is delicious!"
+  "tooltip.liquor_syndicate.cauliflower.tooltip": "This is delicious!",
+
+
+
+
+  "block.liquor_syndicate.invisible_sign": "Invisible Sign"
 }

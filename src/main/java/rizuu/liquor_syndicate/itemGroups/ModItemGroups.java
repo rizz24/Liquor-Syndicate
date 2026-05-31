@@ -33,6 +33,21 @@ public class ModItemGroups {
 
                         entries.add((ModItems.StarlightAshes));
 
+                        entries.add((ModBlocks.sampleBlock_Stair));
+                        entries.add((ModBlocks.sampleBlock_Slab));
+
+                        entries.add((ModBlocks.sampleBlock_Button));
+                        entries.add((ModBlocks.sampleBlock_PressurePlate));
+
+                        entries.add((ModBlocks.sampleBlock_Fence));
+                        entries.add((ModBlocks.sampleBlock_FenceGate));
+                        entries.add((ModBlocks.sampleBlock_Wall));
+
+                        entries.add((ModBlocks.sampleBlock_Door));
+                        entries.add((ModBlocks.sampleBlock_Trapdoor));
+
+                        entries.add((ModBlocks.sampleLamp));
+
 //                        entries.add((ModBlocks.inviSign));
 
                     })).build());

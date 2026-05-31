@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "clicked=false": {
+      "model": "liquor_syndicate:block/lamp"
+    },
+    "clicked=true": {
+      "model": "liquor_syndicate:block/lamp_on"
+    }
+  }
+}

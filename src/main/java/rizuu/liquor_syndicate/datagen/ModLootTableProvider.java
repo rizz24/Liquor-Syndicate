@@ -29,6 +29,21 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.sampleBlock);
         addDrop(ModBlocks.rawSampleBlock);
 
+        addDrop(ModBlocks.sampleBlock_Stair);
+        addDrop(ModBlocks.sampleBlock_Slab, slabDrops(ModBlocks.sampleBlock_Slab));
+
+        addDrop(ModBlocks.sampleBlock_Button);
+        addDrop(ModBlocks.sampleBlock_PressurePlate);
+
+        addDrop(ModBlocks.sampleBlock_Fence);
+        addDrop(ModBlocks.sampleBlock_FenceGate);
+        addDrop(ModBlocks.sampleBlock_Wall);
+
+        addDrop(ModBlocks.sampleBlock_Door, doorDrops(ModBlocks.sampleBlock_Door));
+        addDrop(ModBlocks.sampleBlock_Trapdoor);
+
+
+
 //        addDrop(ModBlocks.inviSign);
 //
 ////        for deepslate ores vvvv

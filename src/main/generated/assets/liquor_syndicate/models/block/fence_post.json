@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "liquor_syndicate:block/sample_block"
+  }
+}

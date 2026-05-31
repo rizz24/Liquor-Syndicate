@@ -21,5 +21,9 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.rawSampleBlock);
 
 //        valueLookupBuilder(BlockTags.SIGNS).add(ModBlocks.inviSign);
+
+        valueLookupBuilder(BlockTags.FENCES).add(ModBlocks.sampleBlock_Fence);
+        valueLookupBuilder(BlockTags.FENCE_GATES).add(ModBlocks.sampleBlock_FenceGate);
+        valueLookupBuilder(BlockTags.WALLS).add(ModBlocks.sampleBlock_Wall);
     }
 }

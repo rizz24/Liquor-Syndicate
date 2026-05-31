@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "liquor_syndicate:block/slab"
+    },
+    "type=double": {
+      "model": "liquor_syndicate:block/sample_block"
+    },
+    "type=top": {
+      "model": "liquor_syndicate:block/slab_top"
+    }
+  }
+}
